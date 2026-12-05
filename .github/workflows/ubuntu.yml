@@ -19,7 +19,7 @@ on:
         default: true
 
 env:
-    PCRE2: pcre2-10.47
+    PCRE2: pcre2-10.49
 
 jobs:
   build-nginx:
